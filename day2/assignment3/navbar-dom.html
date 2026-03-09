@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <title>navbar with dom</title>
+        <style>
+
+
+  *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+  #navbar{
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+  height: 50px;
+    box-shadow: 0 0 10px black;
+  }
+
+  #anchor {
+    text-decoration: none;
+      padding: 8px 20px;
+     color: black;
+  }
+
+   #anchor:hover{
+    background-color: aqua;
+  
+border-bottom: 2px solid blue;
+color: blue;
+border-radius: 5px;
+
+  }
+        </style>
+    </head>
+    <body>
+        <script>
+            const navbar = document.createElement("div");
+            navbar.id = "navbar";
+
+            const navitem1 = document.createElement("a")
+            navitem1.innerText = "Home";
+            navitem1.id = "anchor";
+              const navitem2 = document.createElement("a")
+            navitem2.innerText = "About";
+              navitem2.id = "anchor";
+              const navitem3 = document.createElement("a")
+            navitem3.innerText = "Products";
+              navitem3.id = "anchor";
+              const navitem4 = document.createElement("a")
+            navitem4.innerText = "ContactUs";
+              navitem4.id = "anchor";
+
+            navbar.appendChild(navitem1);
+             navbar.appendChild(navitem2);
+              navbar.appendChild(navitem3);
+               navbar.appendChild(navitem4);
+
+  document.body.appendChild(navbar)
+        </script>
+    </body>
+</html>

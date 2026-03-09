@@ -1,0 +1,22 @@
+#card {
+  width: 270px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px black;
+margin: 20px auto;
+  background-color: rgb(48, 2, 2);
+  color: white;
+}
+
+button{
+    padding: 8px 18px;
+    margin-right: 8px;
+    font-size: 15px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 5px ;
+    background-color: aqua;
+    color:black;
+    
+}

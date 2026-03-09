@@ -1,0 +1,19 @@
+ #card{
+                   margin: 30px auto;
+                width: 300px;
+                box-shadow: 0 0 10px black;
+                height: 500px;
+                text-align: center;
+                padding: 10px;
+            }
+            #image{
+                border-radius: 10px;
+            }
+            #button{
+                padding: 8px 15px;
+                background-color: green;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                font-weight: bold;
+            }

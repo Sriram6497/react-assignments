@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>list with dom</title>
+    </head>
+    <body>
+        <script>
+
+            const div = document.createElement("div");
+             const heading = document.createElement("h2");
+             heading.innerText = "MERN Stack Online Training ";
+             const para = document.createElement("p");
+             para.innerText = "The MERN stack is a popular, JavaScript-based technology stack for building fast, full-stack web applications.";
+          const orderedlist = document.createElement('ol')
+          const list1 = document.createElement("li");
+          list1.innerText = "MongoDB";
+           const list2 = document.createElement("li");
+          list2.innerText = "Express.js";
+           const list3 = document.createElement("li");
+          list3.innerText = "React.js";
+           const list4 = document.createElement("li");
+          list4.innerText = "Node.js";
+
+          orderedlist.appendChild(list1);
+          orderedlist.appendChild(list2);
+          orderedlist.appendChild(list3);
+          orderedlist.appendChild(list4);
+
+          div.appendChild(heading);
+          div.appendChild(para);
+          div.appendChild(orderedlist);
+
+          document.body.appendChild(div);
+
+       </script>
+    </body>
+</html>

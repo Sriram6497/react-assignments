@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Navbar with Jsx</title>
+    <link rel="stylesheet" href="./jsx-navbar.css" />
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+     const navbar = (
+<div id="navbar">
+
+          
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Products</a>
+            <a href="">ContactUs</a>
+    
+    </div>
+
+     );
+
+      ReactDOM.render(navbar, document.getElementById("root"));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+
+
+Tailwind CSS =>	Bootstrap,	Bulma	
+
+Axios => Fetch API,	SuperAgent	
+
+Redux =>	Zustand,	Recoil	
+
+React Hook Form =>	Formik,	Final Form	
+
+React Router =>	Wouter,	Reach Router	
+
+Jest =>	Mocha,	Vitest	

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+          <title>card with dom</title>
+        <style>
+            
+            #card{
+               margin: 30px auto;
+                width: 300px;
+                box-shadow: 0 0 10px black;
+                height: 500px;
+                text-align: center;
+                padding: 10px;
+            }
+            img{
+                border-radius: 10px;
+            }
+            button{
+                padding: 8px 15px;
+                background-color: green;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+       
+
+           <script>
+
+         const card = document.createElement("div");
+         card.id = "card";
+
+         const image = document.createElement("img");
+         image.src = "https://pbs.twimg.com/media/GL2hLS9XoAAZm7m.jpg";
+         image.alt = "rohit sharma image";
+         image.width = "300";
+         image.height = "300";
+
+
+         const heading = document.createElement("h2");
+         heading.innerText = "Rohit Sharma";
+
+         const paragraph = document.createElement("p");
+         paragraph.innerText = "Rohit Gurunath Sharma is an Indian international cricketer and the former captain of the India national cricket team in all formats of the game."
+
+         const btn = document.createElement("button");
+         btn.innerText = "More About";
+
+         card.appendChild(image);
+         card.appendChild(heading);
+         card.appendChild(paragraph);
+         card.appendChild(btn);
+
+
+         document.body.appendChild(card);
+           </script>
+    </body>
+</html>

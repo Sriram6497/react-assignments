@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+       <title>navbar with react element</title>
+    <link rel="stylesheet" href="./navbar.css">
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  </head>
+
+  <body>
+    <div id="root">
+      <script>
+        
+        const navbar = React.createElement("div", {id : "navbar"}, [
+
+        React.createElement("a", {id: "anchor"}, "Home"),
+         React.createElement("a", {id: "anchor"}, "About"),
+          React.createElement("a", {id: "anchor"}, "Products"),
+           React.createElement("a", {id: "anchor"}, "ContactUs")
+
+        ]);
+        ReactDOM.render(navbar, document.getElementById("root"));
+
+      </script>
+    </div>
+  </body>
+</html>

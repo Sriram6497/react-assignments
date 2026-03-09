@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+     <title>list with react element</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  </head>
+
+  <body>
+    <div id="root">
+      <script>
+        const div = React.createElement("div", {id: "container"}, [
+            React.createElement("h2", null, "MERN Stack Online Training"),
+             React.createElement("p", null, "The MERN stack is a popular, JavaScript-based technology stack for building fast, full-stack web applications."), 
+             React.createElement("ol", null, [
+                React.createElement("li", null, "MongoDB"),
+                 React.createElement("li", null, "Express.js"),
+                  React.createElement("li", null, "React.js"),
+                   React.createElement("li", null, "Node.js")
+             ])
+        ]);
+
+        ReactDOM.render(div, document.getElementById("root"));
+       
+      </script>
+    </div>
+  </body>
+</html>
